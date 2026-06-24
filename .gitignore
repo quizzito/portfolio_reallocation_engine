@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Data files (can be large; regenerate locally)
+data/raw/
+data/processed/
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+.env
+*.key

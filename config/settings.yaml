@@ -1,0 +1,27 @@
+simulation:
+  start_date: "2024-01-01"
+  days: 90
+  regions:
+    - US-East
+    - US-West
+    - EU
+
+platforms:
+  meta:
+    alpha: 12000
+    beta: 0.0008
+  google:
+    alpha: 9500
+    beta: 0.0010
+  tiktok:
+    alpha: 7000
+    beta: 0.0015
+
+optimizer:
+  rolling_windows: [3, 7]
+  control_group_pct: 0.10
+  efficiency_floor_mer: 1.5
+  thompson_samples: 1000
+
+budget:
+  total_daily: 50000
